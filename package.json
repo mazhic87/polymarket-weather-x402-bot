@@ -8,6 +8,21 @@
     "polymarket-weather-bot": "./bin/bot.mjs"
   },
   "main": "./src/ev.mjs",
+  "exports": {
+    ".": "./src/ev.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "python/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
   "scripts": {
     "start": "node bin/bot.mjs --sample --once",
     "live": "node bin/bot.mjs --cities nyc,chicago,london,miami --interval 300",

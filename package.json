@@ -1,6 +1,6 @@
 {
   "name": "polymarket-weather-x402-bot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-API-key Polymarket weather & Kalshi prediction-market edge scanner powered by 5-model meteorological consensus (ECMWF/GFS/ICON/GEM/NOAA) and HTTP x402 Base USDC micropayments.",
   "type": "module",
   "license": "MIT",
@@ -52,6 +52,6 @@
     "type": "git",
     "url": "git+https://github.com/mazhic87/polymarket-weather-x402-bot.git"
   },
-  "homepage": "https://sage-x402-tools.sage-ibis.workers.dev",
+  "homepage": "https://sagex402.xyz",
   "author": "mazhic87"
 }

@@ -3,7 +3,7 @@
  * Zero external dependencies (pure ESM, Node 20+).
  */
 
-export const DEFAULT_API_BASE = "https://sage-x402-tools.sage-ibis.workers.dev";
+export const DEFAULT_API_BASE = "https://sagex402.xyz";
 
 /**
  * Compute expected value and fractional Kelly stake for a binary YES contract.

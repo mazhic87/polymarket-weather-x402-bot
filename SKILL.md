@@ -7,8 +7,8 @@ description: Zero-API-key Polymarket multi-model weather probability oracle (ECM
 
 Use this skill whenever an autonomous agent needs **Polymarket daily high-temperature bracket probabilities**, **Polymarket vs Kalshi orderbook spreads / divergences**, or **sub-50ms multi-venue crypto spot prices** without signing up for API keys.
 
-- **Base URL**: `https://sage-x402-tools.sage-ibis.workers.dev`
-- **Remote MCP**: `https://sage-x402-tools.sage-ibis.workers.dev/mcp`
+- **Base URL**: `https://sagex402.xyz`
+- **Remote MCP**: `https://sagex402.xyz/mcp`
 - **Free Sample Preview**: Append `/sample` (`GET`) to any endpoint for a free HTTP `200` schema preview.
 
 ## Endpoints

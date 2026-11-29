@@ -1,7 +1,7 @@
 # Polymarket Weather & Prediction-Market Edge Bot (`polymarket-weather-x402-bot`)
 
 [![npm version](https://img.shields.io/npm/v/polymarket-weather-x402-bot)](https://www.npmjs.com/package/polymarket-weather-x402-bot)
-[![Protocol: x402 Base USDC](https://img.shields.io/badge/x402-Base_USDC-0052FF)](https://sage-x402-tools.sage-ibis.workers.dev/.well-known/x402)
+[![Protocol: x402 Base USDC](https://img.shields.io/badge/x402-Base_USDC-0052FF)](https://sagex402.xyz/.well-known/x402)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-10B981)](./package.json)
 [![Node >= 20](https://img.shields.io/badge/node-%3E%3D20-339933)](./package.json)
 [![Python 3 Stdlib](https://img.shields.io/badge/python-3.9+-3776AB)](./python/weather_edge_bot.py)
@@ -73,7 +73,7 @@ npx skills add mazhic87/polymarket-weather-x402-bot
 {
   "mcpServers": {
     "sage-x402-tools": {
-      "url": "https://sage-x402-tools.sage-ibis.workers.dev/mcp"
+      "url": "https://sagex402.xyz/mcp"
     }
   }
 }

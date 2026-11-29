@@ -1,0 +1,41 @@
+{
+  "name": "polymarket-weather-x402-bot",
+  "version": "1.0.0",
+  "description": "Zero-API-key Polymarket weather & Kalshi prediction-market edge scanner powered by 5-model meteorological consensus (ECMWF/GFS/ICON/GEM/NOAA) and HTTP x402 Base USDC micropayments.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "polymarket-weather-bot": "./bin/bot.mjs"
+  },
+  "main": "./src/ev.mjs",
+  "scripts": {
+    "start": "node bin/bot.mjs --sample --once",
+    "live": "node bin/bot.mjs --cities nyc,chicago,london,miami --interval 300",
+    "test": "node test/selftest.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "polymarket",
+    "polymarket-bot",
+    "kalshi",
+    "prediction-markets",
+    "weather-trading",
+    "weather-oracle",
+    "kelly-criterion",
+    "x402",
+    "base",
+    "usdc",
+    "trading-bot",
+    "ai-agents",
+    "openclaw",
+    "mcp"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mazhic87/polymarket-weather-x402-bot.git"
+  },
+  "homepage": "https://sage-x402-tools.sage-ibis.workers.dev",
+  "author": "mazhic87"
+}

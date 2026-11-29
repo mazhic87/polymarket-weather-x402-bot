@@ -23,10 +23,14 @@ BASE_URL = os.environ.get("SAGE_X402_BASE_URL", "https://sage-x402-tools.sage-ib
 
 
 def call_endpoint(path: str, payload: dict, sample: bool = False):
+    base_headers = {
+        "Accept": "application/json",
+        "User-Agent": "polymarket-weather-x402-bot/1.0 (+https://github.com/mazhic87/polymarket-weather-x402-bot)",
+    }
     if sample:
-        req = urllib.request.Request(f"{BASE_URL}{path}/sample", headers={"Accept": "application/json"})
+        req = urllib.request.Request(f"{BASE_URL}{path}/sample", headers=base_headers)
     else:
-        headers = {"Content-Type": "application/json", "Accept": "application/json"}
+        headers = {**base_headers, "Content-Type": "application/json"}
         sig = os.environ.get("X402_PAYMENT_HEADER")
         if sig:
             headers["PAYMENT-SIGNATURE"] = sig

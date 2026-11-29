@@ -1,5 +1,6 @@
 # Polymarket Weather & Prediction-Market Edge Bot (`polymarket-weather-x402-bot`)
 
+[![npm version](https://img.shields.io/npm/v/polymarket-weather-x402-bot)](https://www.npmjs.com/package/polymarket-weather-x402-bot)
 [![Protocol: x402 Base USDC](https://img.shields.io/badge/x402-Base_USDC-0052FF)](https://sage-x402-tools.sage-ibis.workers.dev/.well-known/x402)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-10B981)](./package.json)
 [![Node >= 20](https://img.shields.io/badge/node-%3E%3D20-339933)](./package.json)
@@ -22,8 +23,8 @@ Includes a built-in **Expected Value (EV) & Fractional-Kelly position sizing eng
 ## Try in 5 Seconds (Free `--sample` Dry-Run, No Wallet Needed)
 
 ```bash
-# Node.js (zero dependencies, runs immediately via npx)
-npx -y github:mazhic87/polymarket-weather-x402-bot --sample --once --cities nyc,chicago,london
+# Node.js (zero dependencies, runs immediately via npx from npmjs.org)
+npx -y polymarket-weather-x402-bot --sample --once --cities nyc,chicago,london
 
 # Or clone & run tests
 git clone https://github.com/mazhic87/polymarket-weather-x402-bot.git

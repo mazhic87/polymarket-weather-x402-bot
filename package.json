@@ -5,7 +5,8 @@
   "type": "module",
   "license": "MIT",
   "bin": {
-    "polymarket-weather-bot": "./bin/bot.mjs"
+    "polymarket-weather-x402-bot": "bin/bot.mjs",
+    "polymarket-weather-bot": "bin/bot.mjs"
   },
   "main": "./src/ev.mjs",
   "exports": {
@@ -49,7 +50,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/mazhic87/polymarket-weather-x402-bot.git"
+    "url": "git+https://github.com/mazhic87/polymarket-weather-x402-bot.git"
   },
   "homepage": "https://sage-x402-tools.sage-ibis.workers.dev",
   "author": "mazhic87"
